@@ -1,0 +1,254 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Resmi Desa Luhu</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#00695c;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+nav{
+    background:#004d40;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    display:block;
+    padding:15px 25px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    background:#00796b;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.section{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#00695c;
+    margin-bottom:15px;
+}
+
+.foto-desa{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.foto-desa img{
+    width:100%;
+    max-width:900px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.bagan-struktur{
+    text-align:center;
+    margin:20px 0;
+}
+
+.bagan-struktur img{
+    width:100%;
+    max-width:1000px;
+    border-radius:10px;
+    border:2px solid #ddd;
+    padding:10px;
+    background:white;
+}
+
+.struktur{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.card{
+    background:#e0f2f1;
+    padding:15px;
+    border-left:5px solid #00695c;
+    border-radius:5px;
+}
+
+.card h3{
+    color:#00695c;
+    margin-bottom:10px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    background:#00695c;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>WEBSITE RESMI DESA LUHU</h1>
+    <p>Kecamatan Huamual • Kabupaten Seram Bagian Barat • Provinsi Maluku</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#pelayanan">Pelayanan</a></li>
+        <li><a href="#informasi">Sistem Informasi</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+<!-- BERANDA -->
+<section id="beranda" class="section">
+
+    <h2>Profil Desa Luhu</h2>
+
+    <div class="foto-desa">
+        <img src="kantor desa luhu.jpg" alt="Profil Desa Luhu">
+    </div>
+
+    <p>
+        Desa Luhu merupakan salah satu desa di Kecamatan Huamual,
+        Kabupaten Seram Bagian Barat, Provinsi Maluku.
+        Website ini dibuat sebagai media informasi dan pelayanan
+        masyarakat berbasis digital.
+    </p>
+
+    <br>
+
+    <h2>Bagan Struktur Organisasi Desa</h2>
+
+    <div class="bagan-struktur">
+        <img src="bagan desa luhu.jpg" alt="Struktur Organisasi Desa">
+    </div>
+
+</section>
+
+<!-- PELAYANAN -->
+<section id="pelayanan" class="section">
+
+    <h2>Pelayanan Desa</h2>
+
+    <div class="card">
+        <h3>Pelayanan Digital</h3>
+        <ul>
+            <li>Surat Keterangan Online</li>
+            <li>Pengaduan Masyarakat Digital</li>
+            <li>Informasi Kependudukan</li>
+            <li>Layanan Administrasi Berbasis Website</li>
+            <li>Informasi Desa Melalui Media Sosial</li>
+        </ul>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Pelayanan Analog</h3>
+        <ul>
+            <li>Pelayanan Langsung di Kantor Desa</li>
+            <li>Pengurusan Surat Manual</li>
+            <li>Musyawarah Desa</li>
+            <li>Konsultasi Aparatur Desa</li>
+            <li>Pelayanan Melalui RT/RW</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- SISTEM INFORMASI -->
+<section id="informasi" class="section">
+
+    <h2>Sistem Informasi Desa</h2>
+
+    <div class="card">
+        <h3>Teknologi Informasi</h3>
+        <p>
+            Informasi desa disebarkan melalui website desa,
+            media sosial, WhatsApp Group warga,
+            dan papan informasi digital.
+        </p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Pengumuman Melalui Masjid</h3>
+        <p>
+            Informasi penting desa diumumkan melalui
+            pengeras suara masjid untuk menjangkau masyarakat.
+        </p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <h3>Pengumuman Tempel Rumah Warga</h3>
+        <p>
+            Informasi resmi ditempel pada papan pengumuman desa
+            dan rumah-rumah warga agar seluruh masyarakat
+            mendapatkan informasi yang sama.
+        </p>
+    </div>
+
+</section>
+
+</div>
+
+<footer>
+    <p>
+        © 2026 Pemerintah Desa Luhu
+    </p>
+</footer>
+
+</body>
+</html>
+```
